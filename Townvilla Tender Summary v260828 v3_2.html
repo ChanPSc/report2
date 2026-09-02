@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Townvilla Tender Summary</title>
+<style>
+  :root{
+    --bg:#f6f7f9; --panel:#fff; --ink:#16202c; --muted:#5c6b7a;
+    --line:#dfe4ea; --head:#243447; --accent:#1f6f8b; --accent-soft:#eaf3f6;
+    --warn-bg:#fff6e6; --warn-line:#e0b34d; --warn-ink:#6b4a05;
+    --ok-bg:#eaf5ec; --ok-line:#79b389;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#12161c; --panel:#1b2129; --ink:#e6ebf1; --muted:#9aa8b6;
+      --line:#2c3541; --head:#0f1419; --accent:#67b7cf; --accent-soft:#1d2b32;
+      --warn-bg:#2e2412; --warn-line:#8a6a1f; --warn-ink:#e8c878;
+      --ok-bg:#16271b; --ok-line:#3d6b4a;
+    }
+  }
+  :root[data-theme="dark"]{
+      --bg:#12161c; --panel:#1b2129; --ink:#e6ebf1; --muted:#9aa8b6;
+      --line:#2c3541; --head:#0f1419; --accent:#67b7cf; --accent-soft:#1d2b32;
+      --warn-bg:#2e2412; --warn-line:#8a6a1f; --warn-ink:#e8c878;
+      --ok-bg:#16271b; --ok-line:#3d6b4a;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:15px;line-height:1.5}
+  .wrap{max-width:1060px;margin:0 auto;padding:26px 18px 60px}
+
+  header.top{background:var(--head);color:#fff;border-radius:10px;padding:22px 24px}
+  header.top .tag{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:#9fc4d4}
+  header.top h1{margin:6px 0 2px;font-size:22px;line-height:1.25}
+  header.top .sub{color:#c6d3de;font-size:13.5px;margin-top:6px}
+  .meta{display:flex;flex-wrap:wrap;gap:6px 24px;margin-top:12px;font-size:12.5px;color:#c6d3de}
+  .meta b{color:#fff;font-weight:600}
+
+  .note{background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);
+    border-radius:8px;padding:11px 14px;font-size:13px;margin:14px 0}
+
+  section{background:var(--panel);border:1px solid var(--line);border-radius:10px;
+    padding:18px 20px;margin:14px 0}
+  h2{font-size:16.5px;margin:0 0 12px;border-left:4px solid var(--accent);padding-left:10px}
+  h2 span.n{color:var(--muted);font-weight:500;margin-right:6px}
+  h3{font-size:13px;margin:18px 0 7px;color:var(--accent);text-transform:uppercase;letter-spacing:.06em}
+  p{margin:6px 0}
+
+  .tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  table{border-collapse:collapse;width:100%;min-width:520px;font-size:13.5px}
+  th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+  th{background:var(--accent-soft);font-weight:600}
+  td.k{width:26%;font-weight:600}
+  td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  tr.total td{background:var(--accent-soft);font-weight:700}
+
+  .pill{display:inline-block;padding:1px 8px;border-radius:20px;font-size:11.5px;
+    border:1px solid var(--line);background:var(--bg);color:var(--muted);white-space:nowrap}
+  .pill.prov,.pill.blank{background:var(--warn-bg);border-color:var(--warn-line);color:var(--warn-ink)}
+  .pill.firm{background:var(--ok-bg);border-color:var(--ok-line);color:var(--ink)}
+
+  ul{margin:5px 0;padding-left:19px}
+  li{margin:3px 0}
+  .src{color:var(--muted);font-size:12.5px;margin:6px 0 0}
+  footer{color:var(--muted);font-size:12px;text-align:center;margin-top:22px}
+
+  @media print{
+    body{background:#fff}
+    section{break-inside:avoid;border-color:#ccc}
+    .wrap{max-width:none;padding:0}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <div class="tag">Tender Information Summary</div>
+  <h1>402-Unit RSKU Townvilla &mdash; Warisan Puteri, Kota Warisan, Sepang</h1>
+  <div class="sub">Cadangan Pembangunan Perumahan Berstrata: 402 Unit Rumah Selangorku Jenis E Khas (Townvilla) 4 Tingkat + Pusat Komuniti + 2 Unit Pencawang Elektrik &mdash; PT 56025 &amp; PT 56026, Mukim Dengkil, Daerah Sepang. Built from the tender documents attached to the IOI Townvilla project, NC QS Consult's Letter of Invitation to Alunan Asas Sdn Bhd, and the architect's tender drawing set (checklist: this skill's bundled default QS checklist, no project-specific checklist file found).</div>
+  <div class="meta">
+    <span>Employer: <b>Pilihan Teraju Sdn Bhd (IOI Properties Group)</b></span>
+    <span>Form of Contract: <b>PAM 2018 With Quantities, as amended</b></span>
+    <span>Tender Closing: <b>25 Sep 2026, 5.00pm</b></span>
+    <span>Report Date: <b>28 Aug 2026 (v3)</b></span>
+  </div>
+</header>
+
+<div class="note">
+  <span class="pill blank">Blank in doc</span> means the tender left that field open &mdash; confirm with NC QS Consult / the Architect before pricing, nothing has been assumed. <b>Update (v2):</b> incorporates NC QS Consult's Letter of Invitation (Ref ncqs/Townvilla(MBW)/INV/04(R1), 26 Aug 2026) addressed to Alunan Asas Sdn Bhd, which fixes the tender closing date and adds the documentation-charge/tender-bond delivery mechanics &mdash; these replace the "blank"/generic findings in Section 2 below. <b>Update (v3):</b> cross-checked against the architect's tender drawing set ("1926_tender drawing_2026 08 20.pdf", 27 sheets, Ar. Heah Che Keng) &mdash; confirms the 26-block site layout, wall/roof construction and the Employer's Level 25 address already reported, and adds the approved-plan reference and the Architect's full registration details in Section 1 below.
+</div>
+
+<section>
+  <h2><span class="n">1.</span> Employer / consultant info</h2>
+  <div class="tw"><table>
+    <tr><th style="width:22%">Role</th><th>Name &amp; Address</th></tr>
+    <tr><td class="k">Employer</td><td>Pilihan Teraju Sdn Bhd &mdash; Level 25, Two IOI City Tower 2, Lebuh IRC, IOI Resort City, 62502 Putrajaya (part of the IOI Properties Group &mdash; the tender requires compliance with IOIPG's Anti-Bribery &amp; Anti-Corruption Policy, Code of Conduct &amp; Business Ethics, Whistleblowing Policy and Supplier Code of Conduct, plus a signed Integrity Pledge). General Manager signing the tender drawings: En. Sew See Huat.</td></tr>
+    <tr><td class="k">Architect</td><td>Heah CK Architect (Ar. Heah Che Keng, LAM Reg. No. A/H86) &mdash; 4A &amp; 4B, Jalan BK5/12A, Bandar Kinrara, 47100 Puchong, Selangor. <span class="pill firm">Corrected (v3)</span> postcode per the architect's tender drawing titleblock &mdash; an earlier source in this tender set gave 47180.</td></tr>
+    <tr><td class="k">Approved plan reference</td><td><span class="pill firm">Stated</span> "Pindaan Kepada Pelan Lulus No. Rujukan: MPSepang 600-34/4/236(15)" dated <b>5 November 2025</b> &mdash; the local-authority (MPSepang) approval reference for this amended layout, per the architect's tender drawing titleblock.</td></tr>
+    <tr><td class="k">C&amp;S Engineer</td><td>Perunding OCS C&amp;S Sdn Bhd &mdash; Bandar Puchong Jaya, 47100 Puchong</td></tr>
+    <tr><td class="k">M&amp;E Engineer</td><td>JY Consult PLT &mdash; Pusat Bandar Puchong, 47100 Puchong</td></tr>
+    <tr><td class="k">Quantity Surveyor</td><td>NC QS Consult &mdash; Neo Damansara, Bandar Damansara Perdana, 47820 Petaling Jaya</td></tr>
+  </table></div>
+
+  <h3>Nominated Sub-Contractors / Nominated Suppliers &mdash; PC and Provisional Sums</h3>
+  <p>Bill 5 carries a <b>single combined Prime Cost &amp; Provisional Sum of RM15,219,600.00</b> for six nominated trades together (not broken out trade-by-trade), with one "ADD Profit and establishment charges %" line and one "ADD Attendance %" line applying to the whole block:</p>
+  <div class="tw"><table>
+    <tr><th style="width:8%">Ref</th><th>Trade covered by the combined PC/Provisional Sum</th></tr>
+    <tr><td>A</td><td>Electrical, Street Lighting &amp; Telephone Infrastructure</td></tr>
+    <tr><td>B</td><td>Internal Electrical Installation</td></tr>
+    <tr><td>C</td><td>Internal Air-Con Piping &amp; Air-Con Unit Installation</td></tr>
+    <tr><td>D</td><td>Internal Cold Water &amp; Sanitary Plumbing</td></tr>
+    <tr><td>E</td><td>Softscape &amp; Hardscape Works</td></tr>
+    <tr><td>F</td><td>Signage Works and Entrance Statement</td></tr>
+  </table></div>
+  <p><span class="pill blank">Blank in doc</span> Prelim p.86 refers to "the Provisional Sum amount as indicated in the Final Summary for contingencies" &mdash; no separate contingency Provisional Sum actually appears as a line in Bill 5 or the Final Summary/Summary of Tender. Worth confirming with the QS consultant whether a contingency sum exists and, if so, where it should sit.</p>
+
+  <h3>Attendance and profit on NSC &mdash; what's allowed</h3>
+  <p>Standard general attendance is priced against the lump PC/Provisional Sum (setting out, use of standing scaffolding/hoists, temporary power &amp; water, space for site office/storage, protection of NSC works). Profit is deemed to include establishment charges and financing cost. If the Contractor's own tender for a PC Sum item is later accepted by the Architect, no separate profit/attendance is payable on that portion (Prelim, "Attendance").</p>
+</section>
+
+<section>
+  <h2><span class="n">2.</span> Tender admin</h2>
+  <div class="tw"><table>
+    <tr><th style="width:26%">Item</th><th>Position in this tender</th></tr>
+    <tr><td class="k">Tender invitation</td><td><span class="pill firm">Stated</span> Letter of Invitation issued by NC QS Consult (Ref ncqs/Townvilla(MBW)/INV/04(R1)) dated <b>26 August 2026</b>, addressed to <b>Alunan Asas Sdn Bhd</b> (Attn: Mr Lam Yin Wai) for the Main Building, Local Infrastructure &amp; P.C. Sums package. Tender documents and drawings distributed the same day as softcopies only via a Google Drive link (no hardcopies issued); queries to Sr Ng Chooi Chooi.</td></tr>
+    <tr><td class="k">Tender closing date/time/place</td><td><span class="pill firm">25 September 2026 (Friday), before 5.00pm</span>, via the Employer's e-submission portal (Laserfiche link disseminated by ecm@ioiproperties.com.my to the tenderer's designated email). This is a firm date confirmed by the Letter of Invitation &mdash; it is not stated in the Conditions of Tendering itself, which only fixes the daily 5.00pm cut-off.</td></tr>
+    <tr><td class="k">Submission format</td><td>E-submission only. Submit both PDF (signed &amp; company-stamped) and Excel/Word. <b>PDF governs over Excel</b> if the two disagree. BQ descriptions must not be amended; any alternative proposal goes in a separate cover letter, not into the BQ itself. All Excel formulas must round to 2 decimal points.</td></tr>
+    <tr><td class="k">Contract documentation charge</td><td><span class="pill firm">RM4,825.00 (excl. SST)</span>, refundable, by crossed cheque in favour of <b>NC QS Consult</b>. Returned to all unsuccessful bona fide tenderers. This is separate from, and in addition to, the tender deposit/bond below.</td></tr>
+    <tr><td class="k">Tender deposit / earnest money (Tender Bond)</td><td>RM10,000.00 by Banker's Cheque or Company Cheque, in favour of <b>Pilihan Teraju Sdn Bhd</b>. Valid for 120 days from submission; forfeited if the tender is withdrawn within that period. Refunded to unsuccessful tenderers on award; the successful tenderer's earnest money is returned only after the Performance Bond is furnished.</td></tr>
+    <tr><td class="k">Delivery of documentation charge &amp; tender bond (hardcopy)</td><td>Both cheques must reach <b>Messrs Pilihan Teraju Sdn Bhd, Tender Box at HQ, Level 26, IOI City Tower 2, Lebuh IRC, IOI Resort City, 62502 Putrajaya</b> by 5.00pm on <b>25 September 2026</b>, in an envelope marked "PRIVATE AND CONFIDENTIAL" with the project title. <span class="pill blank">Worth flagging</span> the Employer's address is given as <b>Level 25</b> elsewhere in the tender documents (Cover Content, Bill 1 Definitions, and now also the architect's tender drawing titleblocks) but as <b>Level 26</b> in this Letter of Invitation &mdash; three sources now agree on Level 25, so this is very likely a typo in the Letter of Invitation. Confirm before hand-delivering, but treat Level 25 as the safer assumption.</td></tr>
+    <tr><td class="k">Tender validity period</td><td>120 days from the closing date &mdash; the tender may not be withdrawn within this period.</td></tr>
+    <tr><td class="k">Documents to submit with the tender</td><td>Priced Preliminary Works Programme (bar-chart, CPM), method statement &amp; plant deployment plan, forecast of workforce by trade, site management personnel resumes, JV agreement (if any), latest Audited Annual Return, and (per Form of Tender) the required rate breakdowns and a signed Integrity Pledge.</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2><span class="n">3.</span> Contract particulars (PAM 2018 With Quantities, as amended)</h2>
+  <p>Unusually for this checklist item, most of the Appendix figures are <b>filled in</b> (not left blank) &mdash; the Amendments &amp; Amplification Notes (Bill 1b) both amend a number of PAM 2018 defaults and complete the Appendix table itself. Amended figures are shown against the PAM default in brackets.</p>
+  <div class="tw"><table>
+    <tr><th style="width:24%">Particular</th><th>Position in this tender</th><th style="width:10%">Clause</th></tr>
+    <tr><td class="k">Contract period</td><td>24 months from the Date of Commencement (Main Tender A &mdash; Employer's fixed completion period). Alternative Tender B lets the Contractor propose its own period, supported by its own structural design and Bills of Quantities.</td><td>Form of Tender / 21.1</td></tr>
+    <tr><td class="k">Date of Commencement / Completion Date</td><td><span class="pill blank">Blank in doc</span> "To be stipulated on the Letter of Award." Contractor is given 2 weeks' mobilisation notice and must commence within 14 days of the LOA/Notice of Possession, whichever is earlier.</td><td>21.1</td></tr>
+    <tr><td class="k">Sectional completion &amp; LAD</td><td><span class="pill firm">Stated</span> Mock-up Unit (1 unit): 6 months from DOC, LAD RM2,500/day. TNB Sub-Stations 1 &amp; 2: 6 months from DOC, LAD RM2,500/day. Remaining Works: 24 months, LAD RM15,000/day. (Early lift-shaft/lift-motor-room sectional completion clause in the Prelim is marked DELETED.)</td><td>21.2 / 22.0</td></tr>
+    <tr><td class="k">Liquidated Damages (whole works)</td><td><span class="pill firm">RM15,000.00 per day</span> for the whole works while incomplete (a "Day" includes Sundays and public holidays for LAD purposes).</td><td>22.0</td></tr>
+    <tr><td class="k">Defects Liability Period</td><td><span class="pill firm">27 months</span> from the date on the Certificate of Practical Completion (PAM 2018 default, if none stated, is 12 months &mdash; amended upward here). A further 3-month liability tail applies to any defect rectified during the DLP.</td><td>15.4</td></tr>
+    <tr><td class="k">Retention % and limit</td><td><span class="pill firm">10%</span> of the value of work executed and materials on site (default is 5%) up to a limit of <b>5% of the Contract Sum</b> &mdash; or the revised Contract Sum, or the Final Account sum, <i>whichever is later</i>.</td><td>30.5</td></tr>
+    <tr><td class="k">Performance Bond</td><td>5% of the Contract Sum (same as PAM default), cash or banker's guarantee, valid until 6 months after Practical Completion. A <b>Director's Guarantee</b> is additionally required alongside the bond (amendment) &mdash; personal liability for the directors who sign it.</td><td>39.1</td></tr>
+    <tr><td class="k">Interim Claim Interval</td><td>1 month (same as PAM default).</td><td>30.1</td></tr>
+    <tr><td class="k">Period of Honouring Certificates</td><td><b>30 days</b> from receipt of the Contractor's invoice based on the certified amount (default is 21 days from the date of the Certificate itself &mdash; note the trigger point has also changed, from certificate date to invoice receipt).</td><td>30.1</td></tr>
+    <tr><td class="k">% of materials/goods on site included in certificate</td><td><span class="pill blank">Blank in doc</span> the Appendix row exists but carries no figure &mdash; PAM 2018 default of 75% would apply if left unstated.</td><td>30.2</td></tr>
+    <tr><td class="k">Period of Delay (before Contractor may determine)</td><td>6 months (default is a continuous 3 months &mdash; amended upward, i.e. more employer-friendly / contractor has to wait longer).</td><td>21.1 / 26.1(d)</td></tr>
+    <tr><td class="k">Period to complete Final Account</td><td>6 months from the date of Practical Completion (default is 15 months &mdash; amended down, a materially tighter close-out window).</td><td>30.10</td></tr>
+    <tr><td class="k">Insurance &mdash; CAR (material damage)</td><td>Sum insured = Contract Sum, plus removal of debris at 1% of Contract Sum, plus professional fees for reinstatement at 10% of Contract Sum (all at PAM default levels). Policy taken out by the Employer on the Contractor's behalf, joint names.</td><td>19.1 / 20.B</td></tr>
+    <tr><td class="k">Insurance &mdash; third-party liability</td><td>Not less than <b>RM2,000,000.00</b> per occurrence (default is RM1,000,000 &mdash; amended upward).</td><td>19.1</td></tr>
+    <tr><td class="k">Insurance deductible</td><td>Not more than <b>RM20,000.00</b> per occurrence (default is RM50,000 &mdash; amended, tighter for the Contractor).</td><td>19.1&ndash;19.4</td></tr>
+    <tr><td class="k">Workmen's Compensation insurance</td><td>Minimum estimated wage roll = 15% of the Contract Sum.</td><td>19.0</td></tr>
+    <tr><td class="k">Fluctuations</td><td>Firm price contract &mdash; no adjustment for materials, labour, duties, SST or FX movements.</td><td>Prelim / Bill 1</td></tr>
+    <tr><td class="k">Dispute resolution</td><td>Adjudication (statutory, but CIPAA is expressly contracted out per Section D cl.16) then Arbitration under <b>AIAC Arbitration Rules</b>, arbitrator appointed by the <b>Director of the Asian International Arbitration Centre</b> (amended from the PAM President).</td><td>36.0 / 37.0</td></tr>
+    <tr><td class="k">QLASSIC minimum score</td><td>70% under both the Pre-QLASSIC (Employer-funded assessor) and the formal CIDB QLASSIC assessment &mdash; achieving it is a pre-requisite for the Certificate of Practical Completion. CIDB's QLASSIC assessment fee is borne by the <i>Contractor</i>; the Pre-QLASSIC assessor's fee is borne by the <i>Employer</i>.</td><td>Supplementary Clauses</td></tr>
+    <tr><td class="k">SHASSIC (safety &amp; health score)</td><td>Target 5-star / 90 points overall; IOIPG's internal monthly "Pre-SHASSIC" target is 85 marks &mdash; penalty RM10,000 for the 1st monthly non-compliance and RM20,000 for the 2nd and each subsequent one, deducted straight from the progress payment.</td><td>Prelim p.96&ndash;97</td></tr>
+    <tr><td class="k">CIDB registration/levy</td><td>Form CIDB L1/96 to be lodged within 14 days of the Letter of Award/Acceptance, or not less than 14 days before commencement, whichever is earlier. Levy borne by the Contractor.</td><td>Prelim p.86</td></tr>
+  </table></div>
+  <p><span class="pill blank">Worth flagging</span> Section D (Special Instructions) cl.16 refers to disputes being "referred to Adjudication and Arbitration as provided for under Clause 34.0 of the Agreement and Conditions of PAM Contract <b>2006</b>" &mdash; the tender is otherwise consistently on the <b>PAM 2018</b> form (whose equivalent arbitration clause, as amended here, is 37.0, not 34.0). Recommend confirming with the Architect/QS which edition's clause numbering actually governs before relying on Section D's cross-reference.</p>
+</section>
+
+<section>
+  <h2><span class="n">4.</span> BQ / Schedule of Works</h2>
+  <h3>Scope of work (per Final Summary / Cover Content)</h3>
+  <div class="tw"><table>
+    <tr><th style="width:10%">Bill</th><th>Description</th><th style="width:14%">Page range</th><th style="width:14%">Status</th></tr>
+    <tr><td>Bill 1</td><td>Preliminaries</td><td>F1/1&ndash;F1/14</td><td><span class="pill firm">Firm</span></td></tr>
+    <tr><td>Bill 2</td><td>Main Building Works &mdash; priced separately for Pad Footing 1 (150kN/m&sup2;) and Pad Footing 2 (100kN/m&sup2;) soil zones</td><td>F2/1&ndash;F2/19/1</td><td><span class="pill firm">Firm</span> (per lot, see below)</td></tr>
+    <tr><td>Bill 3</td><td>Community Hall</td><td>F3/1&ndash;F3/15/1</td><td><span class="pill firm">Firm</span></td></tr>
+    <tr><td>Bill 4</td><td>Local Infrastructure Works &mdash; incl. Bill 4.1 Guardhouse, Bill 4.2 TNB Substation, Bill 4.3 Retaining Wall</td><td>F4/1&ndash;F4/12/1</td><td><span class="pill prov">ALL PROVISIONAL</span> (stated on the Cover Content and Final Summary)</td></tr>
+    <tr><td>Bill 5</td><td>Prime Cost &amp; Provisional Sums</td><td>F5/1&ndash;F5/1/13</td><td>Single lump PC/Prov Sum, see Section 1</td></tr>
+    <tr><td>Bill 6</td><td>Contractor's Alternative Design for Structural Works &mdash; only required for Alternative Tender B</td><td>F6/1&ndash;F6/1/4</td><td>Not priced under Main Tender A</td></tr>
+  </table></div>
+  <p><span class="pill blank">Blank in doc</span> The Summary of Tender (Final Summary) sheets for both Main Tender A and Alternative Tender B are an unpriced pro-forma &mdash; every bill total and the Grand Total to Form of Tender is currently empty, to be completed by the tenderer.</p>
+
+  <h3>Provisional quantities / Rate Only items</h3>
+  <ul>
+    <li>Bill 4 (Local Infrastructure Works, incl. Guardhouse, TNB Substation and Retaining Wall sub-bills) is <b>wholly provisional</b> &mdash; remeasured in full on completion.</li>
+    <li>Bill 2, element "External Wall Finishes" (sheet 12.EWF), item B "Fin, 150mm thick" is billed as <b>Rate Only</b> &mdash; a rate is required with no quantity given, i.e. pure remeasurement exposure.</li>
+    <li>No separate Provisional Sum for contingencies was found (see Section 1) despite the Preliminaries referring to one.</li>
+  </ul>
+
+  <h3>Preambles and measurement rules</h3>
+  <ul>
+    <li>Measured to the Malaysian Standard Method of Measurement of Building Works (SMM2) &mdash; <span class="pill blank">note</span> Bill 1 cites this as the "Second Edition 2000" on page 2 and the "Second Edition 2006" on page 16 of the same document; worth confirming which edition actually applies.</li>
+    <li>Bills are written in <b>Elemental form</b> (functional order), Trade order within each element; dittos and headings carry over pages without repetition.</li>
+    <li>Unpriced items, dashes, or items with no rate are deemed included elsewhere &mdash; not of nil value.</li>
+    <li>Rate discrepancies between identical/similar items across bills: use the pro-rata rate from the same bill first, then the lowest rate from other bills.</li>
+    <li>This is a <b>With Quantities</b> tender for Main Tender A &mdash; BQ quantities are contractual/firm except where expressly marked Provisional. For Alternative Tender B, the Contractor must prepare and submit its <i>own</i> Bills of Quantities for the structural works (take-off risk shifts to the Contractor for that portion only).</li>
+  </ul>
+</section>
+
+<section>
+  <h2><span class="n">5.</span> Main Building Component (from BQ &amp; Schedule of Finishes)</h2>
+  <div class="tw"><table>
+    <tr><th style="width:22%">Component</th><th>Position in this tender</th></tr>
+    <tr><td class="k">Piling</td><td><span class="pill blank">Excluded from this contract.</span> The Preliminaries state plainly that "piling works and pilecaps have been completed at the site by other[s]" &mdash; the Contractor takes over and is responsible for maintaining the already-completed piled works. Piling is not billed in Bill 2.</td></tr>
+    <tr><td class="k">Foundation</td><td>Pad footing on ground beams and apron slab (i.e. the shallow foundation built off the already-completed piling/pile caps), priced in <b>two separate soil-bearing zones</b>: Pad Footing 1 (150kN/m&sup2;) covers Blocks 1&ndash;14, 16 &amp; 18 (16 blocks, 84 lots: 32 End-Lot Type A + 52 Intermediate-Lot Type B); Pad Footing 2 (100kN/m&sup2;) covers Blocks 15, 17, 19&ndash;26 (10 blocks, 50 lots: 20 End-Lot + 30 Intermediate-Lot). 134 lots &times; 3 units per lot (4-storey stack) = 402 units total. Lean concrete Grade 15 blinding under the footings.</td></tr>
+    <tr><td class="k">Structure frame</td><td>RC frame throughout &mdash; columns, beams and slabs in ready-mixed reinforced vibrated <b>green concrete Grade 25</b>, minimum 30% PFA/GGBS cementitious replacement (GreenRE-linked requirement); variance in PFA/GGBS content is expressly stated to <i>not</i> constitute a variation order.</td></tr>
+    <tr><td class="k">Roof structure &amp; covering</td><td>RC flat roof with a fully-bonded liquid-applied membrane ("Mapei" Aquaflex Roof MY, with embedded fibreglass mat), RC slab cast to fall (or optional screed to fall); metal deck roofing to units and the car-park awning ("Astino" PU-insulated profiled sheeting) on prefabricated metal roof trusses (system design, min. 10-year warranty).</td></tr>
+    <tr><td class="k">External / party walls</td><td>200mm thick "HENNER" fire-rated AAC block for party walls; 125mm thick AAC block for external and internal walls, both on a thin-bed adhesive system with steel bracket ties.</td></tr>
+    <tr><td class="k">Internal wall finishing</td><td>Living/dining/bedrooms/yard/A-C ledge: AAC render (sponge finish), painted. All bathrooms: AAC skim coat + 300&times;300mm ceramic tile up to ceiling height. Kitchen: 300&times;300mm ceramic tile to 1500mm height.</td></tr>
+    <tr><td class="k">Internal floor finishing</td><td>300&times;300mm ceramic tile throughout living/dining/entrance/kitchen/bedrooms/yard, with a 2-coat cementitious waterproofing membrane under the tiling in wet areas (baths, yard, air-cond ledge).</td></tr>
+    <tr><td class="k">Internal ceiling finishing</td><td>Suspended Knauf moisture-resistant gypsum plasterboard ceiling (10-year system warranty) to bathrooms; painted skim-coat direct to slab/beam soffit in living/dining/kitchen/bedrooms/yard, with Knauf gypsum board to boxed-up service areas.</td></tr>
+    <tr><td class="k">External wall finishing</td><td>AAC render to a sponge finish, painted (Nippon Weatherbond acrylic system, low-VOC, fungus/algae/chalking resistant).</td></tr>
+    <tr><td class="k">External / common-area floor finishing</td><td>Not itemised as a distinct "external floor" line in the Schedule of Finishes extract; public/common areas (management office, toilets, refuse room, staircases, TNB substation room) are covered separately &mdash; ceramic or homogeneous tile generally, cement-and-sand screed with anti-slip grooves to staircases, and green epoxy paint on rendered floor to the TNB substation room (per TNB specification).</td></tr>
+    <tr><td class="k">External / common-area ceiling finishing</td><td>4.5mm Hume cement board on metal framing (painted) to common-area soffits, staircase soffits and the refuse/bulky-waste room; Knauf exposed-grid suspended ceiling to the Community Hall and its toilets.</td></tr>
+  </table></div>
+  <p class="src"><span class="pill firm">Cross-checked (v3)</span> The architect's tender drawing set confirms this component table against the site plan and unit plans: 26 blocks (Block 1&ndash;26) laid out as End-Lot Type A/A1 and Intermediate Type B/B1 bays, matching the 16+10 block split above; each lot is a vertical stack of 3 residential floors (1st&ndash;3rd, one unit per floor) over a ground floor that is carpark + staircase core only (not a unit); RC column/beam/slab frame on RC pad footing; 125mm lightweight block external/internal walls and 200mm lightweight block party walls extended 230mm above roof for fire separation, consistent with the "AAC block" description already reported. The drawings additionally show individual roof-mounted water tanks per unit, a full door/window schedule, and PVC-coated chain-link boundary fencing (1524mm high) &mdash; none of which change the pricing basis above, but are useful references for the take-off.</p>
+</section>
+
+<footer>
+  Sources: IOI Townvilla project tender documents &mdash; Cover &amp; Content; Sections A (Form of Tender), C (Conditions of Tendering) &amp; D (Special Instructions); Bill 1 Preliminaries (PDF &amp; Amendments/Appendix to PAM 2018); Bill 2 Main Building Works, Bill 5 PC/Provisional Sums (Excel BQs); Summary of Tender; Schedule of Finishes (Appendix I); NC QS Consult Letter of Invitation to Alunan Asas Sdn Bhd, Ref ncqs/Townvilla(MBW)/INV/04(R1), 26 Aug 2026; architect's tender drawing set "1926_tender drawing_2026 08 20.pdf" (27 sheets, Heah CK Architect, Oct 2025). Structured to this skill's bundled fallback QS checklist (no project-specific checklist file was found). Generated 28 Aug 2026, updated (v2) and (v3) same day.
+</footer>
+
+</div>
+</body>
+</html>
